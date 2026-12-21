@@ -36,3 +36,4 @@ Analytics & Local Storage
 Objective speech metrics (WPM, filler words, answer duration, relevance, rubric scores) clearly separated from approximate CV estimates.
 
 Local SQLite database with one-click session history deletion.
+🛠️ Tech StackLayerTechnologiesDesktop UIPyQt6 (plus standalone HTML/JS live preview)Computer VisionOpenCV, MediaPipe, NumPyAudio & Speechsounddevice, Silero VAD, faster-whisper, Piper TTS / pyttsx3Local LLMOllama (localhost:11434)DatabaseSQLite
