@@ -41,6 +41,26 @@ A **privacy-first, 100% local AI Mock Interviewer** for Windows that conducts re
 
 ## 🚀 Quick Start (Windows)
 
-1. **Clone the repository**
+powershell
+# 1. Clone the repository
+git clone [https://github.com/idealhacker-byte/ai-mock-interviewer.git](https://github.com/idealhacker-byte/ai-mock-interviewer.git)
+cd ai-mock-interviewer
+
+# 2. (Optional) Create & activate virtual environment
+python -m venv venv
+.\venv\Scripts\activate
+
+# 3. Install dependencies
+pip install -r requirements.txt
+
+# 4. Pull & start local LLM (Ollama)
+ollama pull qwen2.5:7b
+ollama serve
+
+# 5. Run the standalone Voice Engine
+python voice_engine.py
+
+# 6. Run the full desktop application
+python main.py
    
-`
+
