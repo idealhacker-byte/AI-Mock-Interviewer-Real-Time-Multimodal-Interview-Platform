@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+env/
+.venv/
+
+# Local Database & Logs (Privacy!)
+*.db
+*.sqlite3
+logs/
+*.log
+
+# Local Models (Too big for GitHub)
+models/
+*.onnx
+*.bin
+*.pt
+
+# Environment & Secrets
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
