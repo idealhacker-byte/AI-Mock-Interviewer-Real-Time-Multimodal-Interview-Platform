@@ -1,0 +1,13 @@
+PyQt6>=6.6.0
+opencv-python>=4.9.0
+mediapipe>=0.10.14
+numpy>=1.26.0
+sounddevice>=0.4.6
+pyttsx3>=2.90
+faster-whisper>=1.0.3
+torch>=2.2.0
+torchaudio>=2.2.0
+ollama>=0.3.0
+pydantic>=2.7.0
+requests>=2.31.0
+pytest>=8.2.0
